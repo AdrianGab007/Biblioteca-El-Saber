@@ -20,6 +20,8 @@
 //  [OE6] Validado con 10 casos de prueba documentados.
 // ============================================================
 
+// Actualización del módulo de préstamos.
+
 using System;
 using System.Collections.Generic;
 using System.IO;
